@@ -1,0 +1,465 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<!-- saved from url=(0184)https://mosh-prodb-us-east-1.mathworks.com/static/xXKaTweT/b9c18792-e299-44f3-b6c9-ec1e4cc6ec84/APO.html?snc=HKMW33&mre=https%3A%2F%2Fmosh-prodb-us-east-1.mathworks.com%2F&websocket=on -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      -->
+<title>APO</title>
+<meta name="generator" content="MATLAB 24.2">
+<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
+<meta name="DC.date" content="2024-11-08">
+<meta name="DC.source" content="APO.m">
+<style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; }
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:12px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+span.typesection { color:#A0522D }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style>
+</head>
+<body>
+<div class="content">
+<h2>Contents</h2>
+<div>
+<ul>
+<li>
+<a href="https://mosh-prodb-us-east-1.mathworks.com/static/xXKaTweT/b9c18792-e299-44f3-b6c9-ec1e4cc6ec84/APO.html?snc=HKMW33&amp;mre=https%3A%2F%2Fmosh-prodb-us-east-1.mathworks.com%2F&amp;websocket=on#3">-------------------Start iteration------------------------------------% for It=1:T</a>
+</li>
+<li>
+<a href="https://mosh-prodb-us-east-1.mathworks.com/static/xXKaTweT/b9c18792-e299-44f3-b6c9-ec1e4cc6ec84/APO.html?snc=HKMW33&amp;mre=https%3A%2F%2Fmosh-prodb-us-east-1.mathworks.com%2F&amp;websocket=on#5">-------------------1.Aerial Flight Stage-------------------% if B &gt; 0.5</a>
+</li>
+<li>
+<a href="https://mosh-prodb-us-east-1.mathworks.com/static/xXKaTweT/b9c18792-e299-44f3-b6c9-ec1e4cc6ec84/APO.html?snc=HKMW33&amp;mre=https%3A%2F%2Fmosh-prodb-us-east-1.mathworks.com%2F&amp;websocket=on#7">-------------------1.1 Aerial search.-------------------% Y=PopPos(i,:) + Levy(dim) .* step1 +round(0.5*(0.05+rand))*randn;</a>
+</li>
+<li>
+<a href="https://mosh-prodb-us-east-1.mathworks.com/static/xXKaTweT/b9c18792-e299-44f3-b6c9-ec1e4cc6ec84/APO.html?snc=HKMW33&amp;mre=https%3A%2F%2Fmosh-prodb-us-east-1.mathworks.com%2F&amp;websocket=on#8">-------------------1.2 Swooping predation.-------------------% R=rand(1,dim);</a>
+</li>
+<li>
+<a href="https://mosh-prodb-us-east-1.mathworks.com/static/xXKaTweT/b9c18792-e299-44f3-b6c9-ec1e4cc6ec84/APO.html?snc=HKMW33&amp;mre=https%3A%2F%2Fmosh-prodb-us-east-1.mathworks.com%2F&amp;websocket=on#10">-------------------2.Underwater Foraging Stage-------------------% F=0.5;</a>
+</li>
+<li>
+<a href="https://mosh-prodb-us-east-1.mathworks.com/static/xXKaTweT/b9c18792-e299-44f3-b6c9-ec1e4cc6ec84/APO.html?snc=HKMW33&amp;mre=https%3A%2F%2Fmosh-prodb-us-east-1.mathworks.com%2F&amp;websocket=on#11">-------------------2.1 Gathering foraging-------------------% if rand&lt;0.5</a>
+</li>
+<li>
+<a href="https://mosh-prodb-us-east-1.mathworks.com/static/xXKaTweT/b9c18792-e299-44f3-b6c9-ec1e4cc6ec84/APO.html?snc=HKMW33&amp;mre=https%3A%2F%2Fmosh-prodb-us-east-1.mathworks.com%2F&amp;websocket=on#12">-------------------2.2Intensifying search-------------------% Y=(1+f)* W ;</a>
+</li>
+<li>
+<a href="https://mosh-prodb-us-east-1.mathworks.com/static/xXKaTweT/b9c18792-e299-44f3-b6c9-ec1e4cc6ec84/APO.html?snc=HKMW33&amp;mre=https%3A%2F%2Fmosh-prodb-us-east-1.mathworks.com%2F&amp;websocket=on#13">-------------------2.3Underwater Foraging Stage-------------------% while true</a>
+</li>
+</ul>
+</div>
+<pre class="codeinput"><span class="keyword">function</span> [BestF,BestX,curve]=APO(N,T,lb,ub,dim,fobj)
+</pre>
+<pre class="codeinput">PopPos=zeros(N,dim);
+PopFit=zeros(N,1);
+tent=zeros(N,1);
+tent(1)=rand(1);
+
+<span class="keyword">for</span> i=1:N
+    <span class="keyword">if</span> tent(i)&gt;=0 &amp;&amp; tent(i)&lt;=0.5
+        tent(i+1)=2*rand(1)*tent(i)+rand(1)/N;
+
+    <span class="keyword">else</span>
+        tent(i+1)=2*rand(1)*(1-tent(i))+rand(1)/N;
+    <span class="keyword">end</span>
+
+
+
+    PopPos(i,:)=tent(i).*(ub-lb)+lb;
+    PopFit(i)=fobj(PopPos(i,:));
+<span class="keyword">end</span>
+
+BestF=inf;
+BestX=[];
+
+<span class="keyword">for</span> i=1:N
+    <span class="keyword">if</span> PopFit(i)&lt;=BestF
+        BestF=PopFit(i);
+        BestX=PopPos(i,:);
+    <span class="keyword">end</span>
+<span class="keyword">end</span>
+
+curve=zeros(T,1);
+</pre>
+<pre class="codeoutput error">Not enough input arguments.
+
+Error in APO (line 3)
+PopPos=zeros(N,dim);
+             ^</pre>
+<h2 id="3">-------------------Start iteration------------------------------------% for It=1:T</h2>
+<pre class="codeinput">    <span class="keyword">for</span> i=1:N
+</pre>
+<pre class="codeinput">        theta1=(1/(sqrt(2*pi)*(T/3))) *(1-exp(It^2/(2*(T/3)^2)));
+        B=2*log(1/rand)*theta1;
+</pre>
+<h2 id="5">-------------------1.Aerial Flight Stage-------------------% if B &gt; 0.5</h2>
+<pre class="codeinput">            <span class="keyword">while</span> true
+                K = [1:i-1, i+1:N];
+                RandInd = K(randi([1,N-1]));
+                step1 = PopPos(i, :) - PopPos(RandInd, :);
+                <span class="keyword">if</span> norm(step1) ~= 0 &amp;&amp; ~isequal(PopPos(i, :), PopPos(RandInd, :))
+                    <span class="keyword">break</span>;
+                <span class="keyword">end</span>
+            <span class="keyword">end</span>
+</pre>
+<h2 id="7">-------------------1.1 Aerial search.-------------------% Y=PopPos(i,:) + Levy(dim) .* step1 +round(0.5*(0.05+rand))*randn;</h2>
+<h2 id="8">-------------------1.2 Swooping predation.-------------------% R=rand(1,dim);</h2>
+<pre class="codeinput">            step2=(R-0.5)*pi;
+            S=tan(step2);
+            Z=Y.*S;
+
+            Y = SpaceBound(Y, ub, lb);
+            Z = SpaceBound(Z, ub, lb);
+            NewPop=[Y;Z];
+            NewPopfit=[fobj(Y);fobj(Z)];
+            [~,sorted_indexes]=sort(NewPopfit);
+            newPopPos=NewPop(sorted_indexes(1),:);
+</pre>
+<pre class="codeinput">        <span class="keyword">else</span>
+</pre>
+<h2 id="10">-------------------2.Underwater Foraging Stage-------------------% F=0.5;</h2>
+<pre class="codeinput">            K = [1:i - 1, i + 1:N];
+            RandInd = K(randi([1, N - 1], 1, 3));
+            f=(0.1*(rand-1)*(T-It))/T;
+            <span class="keyword">while</span> true
+                RandInd = K(randi([1 N-1], 1, 3));
+                step1 = PopPos(RandInd(2), :) - PopPos(RandInd(3), :);
+
+                <span class="keyword">if</span> norm(step1) ~= 0 &amp;&amp; RandInd(2) ~= RandInd(3)
+                    <span class="keyword">break</span>;
+                <span class="keyword">end</span>
+            <span class="keyword">end</span>
+</pre>
+<h2 id="11">-------------------2.1 Gathering foraging-------------------% if rand&lt;0.5</h2>
+<pre class="codeinput">                W = PopPos(RandInd(1), :) + F .* step1;
+            <span class="keyword">else</span>
+                W = PopPos(RandInd(1), :) + F .*Levy(dim).* step1;
+            <span class="keyword">end</span>
+</pre>
+<h2 id="12">-------------------2.2Intensifying search-------------------% Y=(1+f)* W ;</h2>
+<h2 id="13">-------------------2.3Underwater Foraging Stage-------------------% while true</h2>
+<pre class="codeinput">                rand_leader_index1 = floor(N * rand() + 1);
+                rand_leader_index2 = floor(N * rand() + 1);
+                X_rand1 = PopPos(rand_leader_index1, :);
+                X_rand2 = PopPos(rand_leader_index2, :);
+                step2 = X_rand1 - X_rand2;
+
+                <span class="keyword">if</span> norm(step2) ~= 0 &amp;&amp; ~isequal(X_rand1, X_rand2)
+                    <span class="keyword">break</span>;
+                <span class="keyword">end</span>
+            <span class="keyword">end</span>
+
+            Epsilon = unifrnd(0, 1);
+            <span class="keyword">if</span> rand&lt;0.5
+                Z = PopPos(i, :) + Epsilon .* step2; <span class="comment">% Eq.(11)4.3</span>
+            <span class="keyword">else</span>
+                Z = PopPos(i, :) + F .* Levy(dim) .* step2;
+            <span class="keyword">end</span>
+
+
+            NewPop=[W;Y;Z];
+            NewPopfit=[fobj(W);fobj(Y);fobj(Z)];
+            [~,sorted_indexes]=sort(NewPopfit);
+            newPopPos=NewPop(sorted_indexes(1),:);
+</pre>
+<pre class="codeinput">        <span class="keyword">end</span>
+
+        newPopPos = SpaceBound(newPopPos, ub, lb);
+        newPopFit = fobj(newPopPos);
+
+        <span class="keyword">if</span> newPopFit &lt; PopFit(i)
+            PopFit(i) = newPopFit;
+            PopPos(i, :) = newPopPos;
+        <span class="keyword">end</span>
+
+
+<span class="comment">%</span>
+        <span class="comment">%max_x=max(PopPos);</span>
+        <span class="comment">%min_x=min(PopPos);</span>
+        <span class="comment">%k=1+(It/T)^2;</span>
+
+        <span class="comment">%for q=1:N</span>
+            <span class="comment">%PopPos(q,:)= (max_x + min_x)/2 + (max_x + min_x)/(2*k) - (PopPos(q,:))/k;</span>
+        <span class="comment">%end</span>
+<span class="comment">%</span>
+</pre>
+<pre class="codeinput">    <span class="keyword">end</span>
+
+
+    <span class="keyword">for</span> i=1:N
+        <span class="keyword">if</span> PopFit(i)&lt;BestF
+            BestF=PopFit(i);
+            BestX=PopPos(i,:);
+        <span class="keyword">end</span>
+    <span class="keyword">end</span>
+
+    curve(It)=BestF;
+
+
+        <span class="comment">%theta2=(1+sqrt(It/T))^8;</span>
+
+        <span class="comment">%max_x=max(PopPos);</span>
+        <span class="comment">%min_x=min(PopPos);</span>
+        <span class="comment">%k=log(It/T);</span>
+
+        <span class="comment">%for q=1:N</span>
+            <span class="comment">%PopPos(q,:)= (max_x + min_x)/2 + (max_x + min_x)/2*k - (PopPos(q,:))/k;</span>
+        <span class="comment">%end</span>
+
+
+<span class="keyword">end</span>
+</pre>
+<pre class="codeinput"><span class="keyword">end</span>
+
+<span class="keyword">function</span> o=Levy(Dim)
+beta=1.5;
+sigma=(gamma(1+beta)*sin(pi*beta/2)/(gamma((1+beta)/2)*beta*2^((beta-1)/2)))^(1/beta);
+u=randn(1,Dim)*sigma;
+v=randn(1,Dim);
+step=u./abs(v).^(1/beta);
+o=step;
+<span class="keyword">end</span>
+</pre>
+<p class="footer">
+<br>
+<a href="https://www.mathworks.com/products/matlab/">Published with MATLAB® R2024b</a>
+<br>
+</p>
+</div>
+<!--
+##### SOURCE BEGIN #####
+function [BestF,BestX,curve]=APO(N,T,lb,ub,dim,fobj)
+
+PopPos=zeros(N,dim);
+PopFit=zeros(N,1);
+tent=zeros(N,1);
+tent(1)=rand(1);
+
+for i=1:N
+    if tent(i)>=0 && tent(i)<=0.5
+        tent(i+1)=2*rand(1)*tent(i)+rand(1)/N;
+
+    else
+        tent(i+1)=2*rand(1)*(1-tent(i))+rand(1)/N;
+    end    
+
+
+
+    PopPos(i,:)=tent(i).*(ub-lb)+lb;
+    PopFit(i)=fobj(PopPos(i,:));
+end
+
+BestF=inf;
+BestX=[];
+
+for i=1:N
+    if PopFit(i)<=BestF
+        BestF=PopFit(i);
+        BestX=PopPos(i,:);
+    end
+end
+
+curve=zeros(T,1);
+%% REPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-Start iterationREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH%
+for It=1:T
+    for i=1:N
+        theta1=(1/(sqrt(2*pi)*(T/3))) *(1-exp(It^2/(2*(T/3)^2)));
+        B=2*log(1/rand)*theta1;
+%% REPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-1.Aerial Flight StageREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-%
+        if B > 0.5
+
+            while true
+                K = [1:i-1, i+1:N];
+                RandInd = K(randi([1,N-1]));
+                step1 = PopPos(i, :) - PopPos(RandInd, :);
+                if norm(step1) ~= 0 && ~isequal(PopPos(i, :), PopPos(RandInd, :))
+                    break;
+                end
+            end
+             %% REPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-1.1 Aerial search.REPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-%
+            Y=PopPos(i,:) +  Levy(dim) .* step1 +round(0.5*(0.05+rand))*randn;
+
+             %% REPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-1.2 Swooping predation.REPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-%
+            R=rand(1,dim);
+            step2=(R-0.5)*pi;
+            S=tan(step2);
+            Z=Y.*S;
+
+            Y = SpaceBound(Y, ub, lb);
+            Z = SpaceBound(Z, ub, lb);
+            NewPop=[Y;Z];
+            NewPopfit=[fobj(Y);fobj(Z)];
+            [~,sorted_indexes]=sort(NewPopfit);
+            newPopPos=NewPop(sorted_indexes(1),:);
+
+        else
+ %% REPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-2.Underwater Foraging StageREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-%
+            F=0.5;
+            K = [1:i - 1, i + 1:N];
+            RandInd = K(randi([1, N - 1], 1, 3));
+            f=(0.1*(rand-1)*(T-It))/T;
+            while true
+                RandInd = K(randi([1 N-1], 1, 3));
+                step1 = PopPos(RandInd(2), :) - PopPos(RandInd(3), :);
+                               
+                if norm(step1) ~= 0 && RandInd(2) ~= RandInd(3)
+                    break;
+                end
+            end
+     
+            %% REPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-2.1	Gathering foragingREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-%
+            if rand<0.5
+                W = PopPos(RandInd(1), :) + F .* step1;
+            else
+                W = PopPos(RandInd(1), :) + F .*Levy(dim).* step1;
+            end
+
+            %% REPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-2.2Intensifying searchREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-%
+            Y=(1+f)*  W ;
+
+            %% REPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-2.3Underwater Foraging StageREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASHREPLACE_WITH_DASH_DASH-%
+            while true
+                rand_leader_index1 = floor(N * rand() + 1);
+                rand_leader_index2 = floor(N * rand() + 1);
+                X_rand1 = PopPos(rand_leader_index1, :);
+                X_rand2 = PopPos(rand_leader_index2, :);
+                step2 = X_rand1 - X_rand2;
+
+                if norm(step2) ~= 0 && ~isequal(X_rand1, X_rand2)
+                    break;
+                end
+            end
+
+            Epsilon = unifrnd(0, 1);
+            if rand<0.5
+                Z = PopPos(i, :) + Epsilon .* step2; % Eq.(11)4.3
+            else
+                Z = PopPos(i, :) + F .* Levy(dim) .* step2;
+            end
+
+
+            NewPop=[W;Y;Z];
+            NewPopfit=[fobj(W);fobj(Y);fobj(Z)];
+            [~,sorted_indexes]=sort(NewPopfit);
+            newPopPos=NewPop(sorted_indexes(1),:);
+
+        end
+
+        newPopPos = SpaceBound(newPopPos, ub, lb);
+        newPopFit = fobj(newPopPos);
+
+        if newPopFit < PopFit(i)
+            PopFit(i) = newPopFit;
+            PopPos(i, :) = newPopPos;
+        end
+
+
+%
+        %max_x=max(PopPos);
+        %min_x=min(PopPos);
+        %k=1+(It/T)^2;
+
+        %for q=1:N
+            %PopPos(q,:)= (max_x + min_x)/2 + (max_x + min_x)/(2*k) - (PopPos(q,:))/k;
+        %end
+%
+
+
+
+    end
+
+
+    for i=1:N
+        if PopFit(i)<BestF
+            BestF=PopFit(i);
+            BestX=PopPos(i,:);
+        end
+    end
+
+    curve(It)=BestF; 
+
+
+        %theta2=(1+sqrt(It/T))^8;
+
+        %max_x=max(PopPos);
+        %min_x=min(PopPos);
+        %k=log(It/T);
+
+        %for q=1:N
+            %PopPos(q,:)= (max_x + min_x)/2 + (max_x + min_x)/2*k - (PopPos(q,:))/k;
+        %end
+
+
+end
+end
+
+function o=Levy(Dim)
+beta=1.5;
+sigma=(gamma(1+beta)*sin(pi*beta/2)/(gamma((1+beta)/2)*beta*2^((beta-1)/2)))^(1/beta);
+u=randn(1,Dim)*sigma;
+v=randn(1,Dim);
+step=u./abs(v).^(1/beta);
+o=step;
+end
+##### SOURCE END #####
+-->
+
+
+</body></html>
